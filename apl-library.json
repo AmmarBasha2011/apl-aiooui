@@ -1,20 +1,20 @@
 {
-  "name": "aiooui",
-  "package": "aiooui",
-  "version": "1.0.0",
-  "title": "مكتبة aiooui — مكتبة aiooui للغة APL للغة APL",
-  "description": "مكتبة aiooui للغة APL. كلمات عربية للغة APL تلف حزمة aiooui.",
-  "entry": "aiooui_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiooui"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiooui"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiooui"
+ "name": "aiooui",
+ "package": "aiooui",
+ "version": "1.0.0",
+ "title": "مكتبة aiooui للغة APL",
+ "description": "مكتبة aiooui للغة APL. كلمات عربية للغة APL تلف حزمة aiooui.",
+ "entry": "aiooui_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiooui"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiooui"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiooui"
 }
